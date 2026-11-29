@@ -10,7 +10,7 @@
 Viviamo già in un futuro iper-connesso e distopico, ma la maggior parte delle tecnologie attorno a noi opera in silenzio: reti wireless che mappano i nostri spostamenti, dispositivi che trasmettono identificativi in chiaro, sensori invisibili normalizzati nella vita quotidiana.
 
 **Capri-Zero** porta alla luce ciò che non conviene insegnare attraverso due azioni concrete:
-1. **Dossier & Contro-informazione:** Spiegare senza filtri e con basi tecniche verificabili come funzionano i sistemi che ci circondano (`@capri_zero` su Instagram).
+1. **Dossier & Contro-informazione:** Spiegare senza filtri e con basi tecniche verificabili come funzionano i sistemi che ci circondano ([`@capri_zero`](https://instagram.com/capri_zero) su Instagram).
 2. **Micro-Cyberware Open-Source:** Progettare dispositivi tascabili, monotematici e **100% passivi** per visualizzare con i propri occhi i segnali invisibili nell'ambiente.
 
 ---
@@ -25,11 +25,12 @@ Viviamo già in un futuro iper-connesso e distopico, ma la maggior parte delle t
 
 ---
 
-### Entra nel Laboratorio (Come Contribuire)
+### Entra nel Laboratorio (come contribuire)
 
-Il codice, gli schemi elettrici e i file per la stampa 3D sono pubblici. Puoi contribuire in due modi:
-* **Segnala un Tema:** Apri una *Issue* nel repository [`dossiers`](https://github.com/capri-zero/dossiers/issues) per proporre una tecnologia invisibile o una notizia cyber da analizzare nei prossimi caroselli.
-* **Replica e Testa:** Costruisci i moduli seguendo le guide hardware e condividi i risultati.
+Il codice, gli schemi elettrici e i file per la stampa 3D sono pubblici e aperti a tutti:
+* **Leggi & Migliora:** Esplora il codice C/ESP-IDF e i file hardware dentro [`mod-01-pocket-radar`](https://github.com/capri-zero/mod-01-pocket-radar). Se hai ottimizzazioni, correzioni o un case 3D migliore, proponili direttamente tramite **Pull Request**.
+* **Consigli & Idee:** Vuoi dare un feedback sull'hardware, suggerire una funzione o proporre un nuovo modulo/tema? Scrivi direttamente nelle [**Discussions**](https://github.com/capri-zero/discussions) dell'organizzazione.
+* **Replica:** Costruisci i dispositivi seguendo le guide nei singoli repository e condividi i risultati.
 
 ---
 
